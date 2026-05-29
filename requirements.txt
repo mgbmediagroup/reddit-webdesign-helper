@@ -1,0 +1,4 @@
+# reddit_scanner.py uses only the Python standard library — no deps needed.
+# These are required for reddit_commenter.py (posting human-approved replies):
+praw>=7.7
+pyairtable>=2.3

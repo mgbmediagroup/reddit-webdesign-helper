@@ -1,0 +1,15 @@
+# Secrets — never commit credentials
+.env
+*.env
+secrets.json
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Local output
+*.json
+!package.json
+.DS_Store
